@@ -1,5 +1,4 @@
 """Live webcam PDF417 scanner -> delivery route lookup.
-
 Keys: q = quit
       s = save frame
 """
